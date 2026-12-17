@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+results/
+.env
+.DS_Store
+*.pdf
+.ipynb_checkpoints/
+*.ipynb
