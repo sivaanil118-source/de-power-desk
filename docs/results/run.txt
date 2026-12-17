@@ -1,0 +1,3 @@
+SMARD
+{'demo': False, 'skip_download': False, 'extended': False, 'no_lgbm': False, 'sensitivity': False, 'start': '2019-01-01', 'end': '2026-01-01', 'test': '2025-01-01'}
+Hourly data hash 68e1fc09ae9375b89ccad48cc5406e5a462c3a919616516cb50d9c9282cb5cc0
